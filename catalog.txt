@@ -1,12 +1,25 @@
-# MetricOS wallpaper catalog
-# One line per image:  Display name|https://full-url-to-image.jpg
-# Host this file on GitHub raw, your server, or paste the URL into user_wall_catalog.txt
+# Espacios, nebulosas y estrellas
+Pillars of Creation | https://upload.wikimedia.org/wikipedia/commons/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg
+Carina Nebula | https://upload.wikimedia.org/wikipedia/commons/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg
+Sombrero Galaxy | https://upload.wikimedia.org/wikipedia/commons/5/5e/M104_ngc4594_sombrero_galaxy_hi-res.jpg
+Andromeda Core | https://upload.wikimedia.org/wikipedia/commons/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg
+Saturn Rings | https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg
+Earth from Orbit | https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg
 
-Mountain lake|https://picsum.photos/id/1015/1920/1080
-Forest path|https://picsum.photos/id/1018/1920/1080
-Ocean waves|https://picsum.photos/id/1019/1920/1080
-City lights|https://picsum.photos/id/1016/1920/1080
-Desert dunes|https://picsum.photos/id/1040/1920/1080
-Night sky|https://picsum.photos/id/1039/1920/1080
-Rocky shore|https://picsum.photos/id/1036/1920/1080
-Foggy woods|https://picsum.photos/id/1043/1920/1080
+# Naturaleza y paisajes
+Aurora Borealis | https://upload.wikimedia.org/wikipedia/commons/a/aa/Polar_lights_over_akureyri.jpg
+Yosemite Valley | https://upload.wikimedia.org/wikipedia/commons/1/13/Tunnel_View%2C_Yosemite_Valley%2C_California_-_Oct_2006.jpg
+Mount Fuji Dawn | https://upload.wikimedia.org/wikipedia/commons/1/1b/080103_hakkai_fuji.jpg
+Dolomites Peaks | https://upload.wikimedia.org/wikipedia/commons/4/4a/Tre_Cime_di_Lavaredo_2.jpg
+Iceland Coast | https://upload.wikimedia.org/wikipedia/commons/0/03/Reynisfjara_beach%2C_Iceland.jpg
+Bamboo Forest | https://upload.wikimedia.org/wikipedia/commons/3/3e/Arashiyama_Bamboo_Grove%2C_Kyoto%2C_Japan.jpg
+
+# Arquitectura y noche urbana
+Tokyo Night | https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1920&q=80
+Cyberpunk Street | https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&q=80
+Minimalist Concrete | https://images.unsplash.org/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&q=80
+Neon Bridge | https://images.unsplash.org/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=1920&q=80
+
+# Abstractos y color
+Abstract Waves | https://images.unsplash.com/photo-1557672172-298e090bd0f1?auto=format&fit=crop&w=1920&q=80
+Dark Gradient | https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=1920&q=80
