@@ -1,0 +1,12 @@
+# MetricOS wallpaper catalog
+# One line per image:  Display name|https://full-url-to-image.jpg
+# Host this file on GitHub raw, your server, or paste the URL into user_wall_catalog.txt
+
+Mountain lake|https://picsum.photos/id/1015/1920/1080
+Forest path|https://picsum.photos/id/1018/1920/1080
+Ocean waves|https://picsum.photos/id/1019/1920/1080
+City lights|https://picsum.photos/id/1016/1920/1080
+Desert dunes|https://picsum.photos/id/1040/1920/1080
+Night sky|https://picsum.photos/id/1039/1920/1080
+Rocky shore|https://picsum.photos/id/1036/1920/1080
+Foggy woods|https://picsum.photos/id/1043/1920/1080
