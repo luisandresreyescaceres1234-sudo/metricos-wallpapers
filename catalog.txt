@@ -10,26 +10,26 @@ Earth from Orbit | https://images.unsplash.com/photo-1658279165324-454de0ee3da6?
 Mountain lake | https://picsum.photos/id/1015/1920/1080
 Forest path | https://picsum.photos/id/1018/1920/1080
 Ocean waves | https://picsum.photos/id/1019/1920/1080
-City lights | https://picsum.photos/id/1016/1920/1080
-Desert dunes | https://picsum.photos/id/1040/1920/1080
-Night sky | https://picsum.photos/id/1039/1920/1080
-Rocky shore | https://picsum.photos/id/1036/1920/1080
+Canyon | https://picsum.photos/id/1016/1920/1080
+Mountain castle | https://picsum.photos/id/1040/1920/1080
+Green Valley | https://picsum.photos/id/1039/1920/1080
+Snowny shore | https://picsum.photos/id/1036/1920/1080
 Foggy woods | https://picsum.photos/id/1043/1920/1080
 
 # Naturaleza y paisajes
 Aurora Borealis | https://images.unsplash.com/photo-1788686674577-abcf0930496e?auto=format&fit=crop&w=1920&h=1080&q=80
 Yosemite Valley | https://get.wallhere.com/photo/sunlight-landscape-forest-mountains-hill-lake-nature-reflection-sky-snow-winter-morning-mist-Yosemite-National-Park-atmosphere-national-park-valley-wilderness-Yosemite-Valley-Bank-mount-scenery-cloud-tree-mountain-1920x1080-px-highland-computer-wallpaper-mountainous-landforms-mountain-range-meteorological-phenomenon-fell-834401.jpg
-Mount Fuji Dawn | https://c.wallhere.com/photos/78/62/nature_landscape_mountains_Mount_Fuji_Japan_evening_hills_trees-92025.jpg!d
+Mount Dawn | https://c.wallhere.com/photos/78/62/nature_landscape_mountains_Mount_Fuji_Japan_evening_hills_trees-92025.jpg!d
 Dolomites Peaks | https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&h=1080&q=80
 Iceland Coast | https://images.unsplash.com/photo-1476610182048-b716b8518aae?auto=format&fit=crop&w=1920&h=1080&q=80
 Bamboo Forest | https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1920&h=1080&q=80
 
 # Arquitectura y noche urbana
 Tokyo Night | https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1920&h=1080&q=80
-Cyberpunk Street | https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&h=1080&q=80
+Old Castle | https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&h=1080&q=80
 Minimalist Concrete | https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&h=1080&q=80
-Neon Bridge | https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=1920&h=1080&q=80
+Stylish watch | https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=1920&h=1080&q=80
 
 # Abstractos y color
 Abstract Waves | https://images.unsplash.com/photo-1557672172-298e090bd0f1?auto=format&fit=crop&w=1920&h=1080&q=80
-Dark Gradient | https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=1920&h=1080&q=80
+Light Gradient | https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=1920&h=1080&q=80
